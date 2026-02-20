@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Character Counter</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="main-header">
+        <img src="logo-dark-theme.svg" alt="company logo" />
+        <img class="mode-switch" src="icon-sun.svg" alt="sun icon" />
+      </header>
+      <h1 class="main-heading">Analyze your text in real-time</h1>
+      <textarea
+        class="text-area"
+        name="text-area"
+        id="text-area"
+        placeholder="Start typing here... (or paste your text)"
+      ></textarea>
+      <div class="input-options">
+        <ul class="input-options-list">
+          <li class="input-options-item">
+            <input class="textarea-checkbox" type="checkbox" id="spaces" />
+            <label for="spaces">Exclude spaces</label>
+          </li>
+          <li class="input-options-item">
+            <input
+              class="textarea-checkbox"
+              type="checkbox"
+              id="character-limit"
+            />
+            <label for="character-limit">Set Character Limit</label>
+          </li>
+        </ul>
+        <p class="input-options-text">Aprox. reading time: 0 minute</p>
+      </div>
+      <ul class="counters-list">
+        <li class="counters-item counters-purple">
+          <p class="counters-number">00</p>
+          <p class="counters-text">Total Characters</p>
+        </li>
+        <li class="counters-item counters-orange">
+          <p class="counters-number">00</p>
+          <p class="counters-text">Word Count</p>
+        </li>
+        <li class="counters-item counters-red">
+          <p class="counters-number">00</p>
+          <p class="counters-text">Sentence Count</p>
+        </li>
+      </ul>
+      <div class="letter-density"></div>
+      <h2 class="letter-density-heading">Letter Density</h2>
+      <p class="letter-density-text">
+        No Characters found. Start typing to see letter density
+      </p>
+    </div>
+  </body>
+</html>
